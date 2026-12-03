@@ -1,0 +1,484 @@
+﻿repo,stars,updated,tags,desc
+snakemake-workflows/rna-seq-star-deseq2,373,2026-10-09,snakemake;sciworkflows;reproducibility;gene-expression-analysis;deseq2,RNA-seq workflow using STAR and DESeq2
+franciscozorrilla/metaGEM,262,2026-05-16,metagenomics;computational-biology;metabolic-models;gut-microbiome;snakemake;metagenome-assembled-genomes;mags;metabolism;bioinformatics;flux-balance-analysis;genome-scale-metabolic-model;metabolic-modeling;microbial-ecology;microbiome;systems-biology,:gem: An easy-to-use workflow for generating context specific genome-scale metabolic models and pred…
+snakemake-workflows/dna-seq-gatk-variant-calling,207,2023-06-29,reproducibility;snakemake;sciworkflows;genomic-variant-calling;gatk,This Snakemake pipeline implements the GATK best-practices workflow
+cbg-ethz/V-pipe,147,2026-06-21,ngs;snakemake;conda;biohackeu20;virus;sequencing;bioinformatics;bioinformatics-pipeline;biohackcovid20;sars-cov-2;sarscov2;hiv;genomics;biohackeu21;biohackeu22,V-pipe is a pipeline designed for analysing NGS data of short viral genomes
+snakemake-workflows/snakemake-workflow-template,126,2026-03-27,,A template for standard compliant snakemake-workflows
+moiexpositoalonsolab/grenepipe,102,2025-06-28,variant-calls;snakemake;evolve-and-resequence;population-genetics;ancient-dna;variant-calling;pool-sequencing;genomic-variant-calling;snakemake-workflow,"A flexible, scalable, and reproducible pipeline to automate variant calling from raw sequence reads,…"
+epigen/atacseq_pipeline,93,2025-11-25,snakemake;atac-seq;python;bioinformatics;workflow;ngs;pipeline;biomedical-data-science;bash,"Ultimate ATAC-seq Data Processing, Quantification and Annotation Snakemake Workflow and MrBiomics Mo…"
+snakemake-workflows/dna-seq-varlociraptor,90,2026-11-03,varlociraptor;sciworkflows;snakemake;reproducibility;genomic-variant-calling,A Snakemake workflow for calling small and structural variants under any kind of scenario (tumor/nor…
+GooglingTheCancerGenome/sv-callers,79,2025-02-14,bioinformatics;structural-variants;sv-calling;germline-variants;somatic-variants;cancer-genomics;wgs;workflow;snakemake;hpc-applications,Snakemake-based workflow for detecting structural variants in genomic data
+epigen/enrichment_analysis,77,2026-08-03,bioinformatics;genomic-regions;enrichment-analysis;atac-seq;biomedical-data-science;chip-seq;gene-set-enrichment;gene-sets;rna-seq;visualization;pipeline;snakemake;workflow;motif-enrichment-analysis,A Snakemake workflow and MrBiomics module for performing genomic region set and gene set enrichment …
+snakemake-workflows/rna-seq-kallisto-sleuth,69,2026-10-15,snakemake;kallisto;sleuth;rna-seq;differential-expression;sciworkflows;reproducibility,A Snakemake workflow for differential expression analysis of RNA-seq data with Kallisto and Sleuth.
+epigen/unsupervised_analysis,67,2026-08-03,data-science;high-dimensional-data;snakemake;workflow;unsupervised-learning;principal-component-analysis;umap;pca;visualization;clustering;data-visualization;dimensionality-reduction;heatmap;densmap;cluster-analysis;cluster-validation;clustering-algorithm;clustree;leiden-algorithm,A general purpose Snakemake workflow and MrBiomics module to perform unsupervised analyses (dimensio…
+epigen/dea_limma,62,2026-03-24,atac-seq;bioinformatics;biomedical-data-science;chip-seq;differential-expression-analysis;limma;limma-trend;limma-voom;rna-seq;snakemake;visualization;volcano-plot;workflow;scrna-seq;statistics;r;dea,A Snakemake workflow and MrBiomics module for performing and visualizing differential analyses of NG…
+epigen/scrnaseq_processing_seurat,54,2026-01-29,bioinformatics;workflow;snakemake;scrna-seq;biomedical-data-science;cite-seq;sccrispr-seq;10xgenomics;snrna-seq;single-cell;visualization,A Snakemake workflow and MrBiomics module for processing and visualizing (multimodal) sc/snRNA-seq d…
+epigen/mixscape_seurat,51,2025-12-07,bioinformatics;biomedical-data-science;perturbation-analysis;sccrispr-seq;scrna-seq;single-cell;snakemake;snrna-seq;visualization;workflow,A Snakemake workflow and MrBiomics module for performing perturbation analyses of pooled (multimodal…
+epigen/spilterlize_integrate,49,2026-01-09,atac-seq;batch-effect;chip-seq;count-matrix;dimensionality-reduction;integration;ngs;normalization;rna-seq;bioinformatics;biomedical-data-science;pipeline;snakemake;visualization;workflow;confounding-effects,"A Snakemake workflow and MrBiomics module to split, filter, normalize, integrate and select highly v…"
+sneuensc/mapache,35,2026-09-02,adna;ancient-dna;genomics;mapping;mapper;pipeline;workflow;snakemake;fastq;bam,mapping pipeline for ancient DNA
+zavolanlab/zarp,35,2026-01-29,bioinformatics;rna-seq;snakemake;conda;docker;fair;high-throughput;pipeline;reproducible-research;singularity;transcriptomics;workflow,The Zavolab Automated RNA-seq Pipeline
+LiaOb21/colora,33,2026-04-07,chromosome-level-assembly;genome-assembly;genome-scaffolding;organelle-assembler,A snakemake workflow for de novo genome assembly. It produces chromosome-scale primary/phased assemb…
+nismod/open-gira,28,2026-10-14,,Open-data Global Infrastructure Risk/Resilience Analysis
+zjnolen/PopGLen,27,2026-03-19,snakemake;bioinformatics;bioinformatics-pipeline;genotype-likelihoods;population-genomics;whole-genome-sequencing;museomics;angsd,Bioinformatics pipeline to process whole genome resequencing data and perform genotype likelihood ba…
+akcorut/kGWASflow,26,2024-06-11,snakemake;genomics;gwas;gwas-pipeline;kmers;bioinformatics-pipeline;ngs;sciworkflows;bioinformatics;conda;pipeline;association-mapping;bioinformatics-tool;gwas-tools;structural-variation;workflow,kGWASflow is a Snakemake workflow for performing k-mers-based GWAS.
+friendsofstrandseq/mosaicatcher-pipeline,26,2026-08-26,bioinformatics;pipeline;snakemake;strand-seq;mosaicatcher;genomics,Integrated workflow for SV calling from single-cell Strand-seq data
+epigen/dea_seurat,25,2025-09-05,bioinformatics;biomedical-data-science;differential-expression-analysis;scrna-seq;single-cell;snakemake;snrna-seq;visualization;workflow;volcano-plot,A Snakemake workflow and MrBiomics module for performing differential expression analyses (DEA) on (…
+epigen/genome_tracks,25,2025-08-05,atac-seq;bioinformatics;pipeline;python;rna-seq;snakemake;visualization;workflow;biomedical-data-science;genomic-regions;genome-browser;genome-track;scrna-seq,A Snakemake workflow and MrBiomics module for easy visualization of genome browser tracks of aligned…
+ncherric/Iliad,23,2024-01-21,automatic;genetics;genomics-data;snakemake;workflow;bioinformatics;fastq;genomics;modularization;cram;idat;vcf,ILIAD: A suite of automated Snakemake workflows for processing genomic data for downstream applicati…
+IKIM-Essen/uncovar,22,2025-12-17,sars-cov-2;variant-calling;lineage-assignment,Transparent and robust SARS-CoV-2 variant calling and lineage assignment with comprehensive reportin…
+ylab-hi/ScanNeo2,22,2026-11-02,epitope;gene-fusion;indels;neoantigens;peptide;snakemake;snakemake-workflow;splicing;exitron;neoepitope;immunotherapy;vaccine,Snakemake-based computational workflow for neoantigen prediction from diverse sources
+MathiasEskildsen/ONT-AmpSeq,21,2026-05-08,,Snakemake workflow to generate OTU tables from barcoded ONT data
+tucca-cellag/tucca-rna-seq,19,2026-03-09,bioinformatics;conda;high-throughput;reproducibility;rna-seq;singularity;snakemake;snakemake-workflow;transcriptomics;apptainer;ideal;renv;genetonic;pcaexplorer;clusterprofiler;deseq2;differential-expression;salmon;pathway-enrichment-analysis;quality-control,"TUCCA’s RNA-Seq Workflow for Read Quantification, Differential Expression, and Pathway Enrichment An…"
+kircherlab/MPRAsnakeflow,17,2026-10-12,,With this snakemake pipeline you can process your MPRA sequencing data (assignment and count). It is…
+DavideBrex/SpikeFlow,14,2026-04-11,bioinformatics;bioinformatics-pipeline;chip-seq;normalisation;snakemake;snakemake-workflows;spike-ins,"Pipeline to analyse ChIP-Rx data, i.e ChIP-Seq with reference exogenous genome spike-in normalizatio…"
+MPUSP/snakemake-ms-proteomics,14,2026-09-25,bioinformatics;conda;mass-spectrometry;pipeline;proteomics;snakemake;snakemake-workflow;workflow,Pipeline for automatic processing and quality control of mass spectrometry data
+ncbench/ncbench-workflow,13,2026-10-07,,No description available.
+snakemake-workflows/dna-seq-benchmark,13,2026-09-11,,"A snakemake workflow for benchmarking variant calling approaches with Genome in a Bottle (GIAB), CHM…"
+IKIM-Essen/RiboSnake,12,2026-07-30,,16S pipeline using qiime2 created with snakemake
+SchlossLab/mikropml-snakemake-workflow,12,2025-02-26,snakemake;machine-learning;rstats,Snakemake template for building reusable and scalable machine learning pipelines with mikropml
+epigen/rnaseq_pipeline,12,2025-08-05,bash;bioinformatics;biomedical-data-science;ngs;pipeline;python;rna-seq;rna-seq-pipeline;rnaseq;snakemake;workflow,"RNA-seq Data Processing, Quantification and Annotation Snakemake Workflow and MrBiomics Module."
+StergachisLab/IsoSeq_smk,10,2026-11-04,,Pipeline for MAS-Seq processing
+epigen/fetch_ngs,10,2025-06-23,bam;database;fastq;genomics;next-generation-sequencing;ngs;repository,Workflow to Fetch Public Sequencing Data and Metadata Using iSeq and MrBiomics Module.
+TRON-Bioinformatics/oblx,9,2026-10-22,ngs-analysis;reproducible-research;snakemake-workflow;snakemake;oblx;workflow,Reproducible generation of references and resources for next generation sequencing pipelines.
+Zilong-Li/lcWGS-imputation-workflow,9,2024-08-12,genotype-imputation;low-coverage-sequencing;snakemake-workflows,Imputation workflow for low coverage whole genome sequencing data
+fischuu/Snakebite-Holoruminant-MetaG,9,2026-11-17,metagenomics;snakemake;snakemake-workflow;dna;metagenome-assembled-genomes,Easy to use Snakemake metagenomic pipeline that covers a) read-based analysis b) contig based analys…
+niekwit/crispr-screens,9,2026-10-27,bioinformatics-pipeline;crispr-screen-analysis;snakemake-workflow,Snakemake workflow for CRISPR-Cas9 screen analysis
+MPUSP/snakemake-crispr-guides,8,2026-07-14,bioinformatics-pipeline;crispr;crispr-design;guide-rna-library;python3;r-markdown;snakemake;workflow;snakemake-workflow,A Snakemake workflow for the design of small guide RNAs (sgRNAs) for CRISPR applications.
+PathoGenOmics-Lab/VIPERA,8,2026-05-02,bioinformatics;intrahost;sars-cov-2;virus-evolution;reporting;snakemake,A Snakemake workflow for SARS-CoV-2 Viral Intra-Patient Evolution Reporting and Analysis
+boulardlab/3t-seq,8,2026-11-04,bioinformatics-pipeline;rna-seq-analysis;snakemake;transposable-elements;trna,"A Snakemake workflow for single copy gene, transposable elements and tRNA expression analysis"
+odcambc/dumpling,8,2026-09-11,,A Snakemake-based pipeline for analysing deep mutational scanning experiments.
+semenko/serpent-methylation-pipeline,8,2026-02-11,bsseq;methylation;pipeline;snakemake;emseq;bisulfite;bs-seq;em-seq;epigenetics,"An efficient, documented, reproducible Snakemake methylation analysis pipeline for BS-seq and EM-seq…"
+usnistgov/defrabb,8,2026-10-06,,Genome In A Bottle Development Framework for Assembly Based Benchmarks
+GArcho44/snvs-annotation-pipeline,7,2026-11-09,alphafold;bioinformatics;esmfold;microbial-genomics;microbiome;protein-structure;snakemake-workflow;structural-bioinformatics,"proStAMP is a Snakemake pipeline for protein structure-based annotation of microbial SNPs, integrati…"
+MPUSP/snakemake-ont-bacterial-variants,7,2026-03-24,bioinformatics-pipeline;conda;nanopore;singularity;snakemake;variant-calling;workflow,A Snakemake workflow for the identification of variants in bacterial genomes using nanopore long-rea…
+NCI-CGR/TriosCompass_v2,7,2026-06-22,,Trios analysis workflow written in Snakemake
+SarahSaadain/pastForward,7,2026-10-08,adna;genomics;pipeline;snakemake;ancientdna;multiqc;bioinformatics;bioinformatics-pipeline;bam;copy-number-variation;hdna;taxonomic-binning;taxonomic-classification;taxonomic-profiling;time-series-analysis;transposable-elements;transposon-detection;transposons;historical-dna,"A Snakemake-based pipeline for processing and quality-controlling ancient and historical DNA data, i…"
+PyPSA/grid-builder,6,2026-09-25,electricity;model;openstreetmap;power-systems;pypsa;snakemake,A modular Snakemake workflow for constructing and validating power grid models using OpenStreetMap d…
+daspacio9/pooledpremiumpcrpipeline2,6,2026-11-05,,A snakemake pipeline for multiplex sequencing using the Plasmidsaurus Premium PCR service
+dbespiatykh/RDscan,6,2025-03-13,bioinformatics;snakemake;mycobacterium;mycobacterium-tuberculosis-complex;structural-variants;bacterial-genome-analysis;mycobacterium-tuberculosis,A snakemake workflow for regions of difference discovery in Mycobacterium tuberculosis complex (MTBC…
+niekwit/cut_and_run,6,2026-11-12,bioinformatics;ngs-analysis;snakemake;snakemake-workflow,Snakemake workflow for Cut & Run
+niekwit/rna-seq-salmon-deseq2,6,2026-09-22,bioinformatics;snakemake;snakemake-workflow,Snakemake workflow for RNA-Seq differential transcript analysis using Salmon/Deseq2
+nodrogluap/tamor,6,2026-10-28,cancer-genomics;dragen;mutation-analysis;pcgr;ruo;sciworkflows;bioinformatics-pipeline,Illumina Dragen cancer genome and transcriptome analysis automation using Snakemake
+zavolanlab/mirflowz,6,2026-05-09,bioinformatics;isomirs;mirna;snakemake;workflow,Snakemake workflow for the mapping and quantification of miRNAs and isomiRs from miRNA-Seq libraries…
+GooglingTheCancerGenome/sv-gen,5,2023-01-19,bioinformatics;structural-variants;cancer-genomics;wgs;simulator;workflow;snakemake;hpc-applications,Snakemake-based workflow for generating artificial genomes with structural variants
+GuttmanLab/chipdip-pipeline,5,2026-06-30,chip-seq;snakemake,Pipeline to process sequencing reads from a ChIP-DIP experiment
+IHGGM-Aachen/CNVand,5,2024-11-07,,A snakemake workflow to analyse and annotate copy number variants
+MPUSP/snakemake-bacterial-riboseq,5,2026-04-07,bioinformatics-pipeline;conda;riboseq;ribosome-profiling;singularity;snakemake;workflow,Bacterial-Riboseq: A Snakemake workflow for the analysis of riboseq data in bacteria.
+MPUSP/snakemake-ont-basecalling,5,2026-03-24,basecalling;cluster;dorado;nanopore-sequencing;oxford-nanopore;parallel-computing;slurm;snakemake;snakemake-workflow,A Snakemake workflow for basecalling and demultiplexing of Oxford Nanopore data using Dorado.
+cbib/SpaceBlocks,5,2026-10-15,,No description available.
+khanlab/SPIMprep,5,2026-04-07,,"A Snakemake workflow for pre-processing single plane illumination microscopy (SPIM, aka lightsheet m…"
+magwenelab/WeavePop,5,2026-10-02,copy-number-variant;database;eukaryotic-genomes;genomic-variants;population-genomics;shiny-app;variant-effect-prediction,Workflow to Explore and Analyze Variants of Eukaryotic Populations
+modelblocks-org/module_geo_boundaries,5,2026-10-05,geospatial-analysis;snakemake,Custom-made geopolitical boundary datasets for energy systems modelling 🌎
+niekwit/damid-seq,5,2026-06-25,bioinformatics-pipeline;damid;snakemake-workflow,DamMapper: Snakemake workflow for DamID-Seq analysis
+niekwit/rna-seq-star-tetranscripts,5,2026-11-26,ngs-pipeline;rna-seq-pipeline;snakemake-workflow;transposable-elements,Snakemake workflow for transposable element RNA-Seq using TEtranscripts
+open2c/distiller-sm,5,2026-09-29,bioinformatics;bioinformatics-pipeline;hi-c;hic;snakemake;snakemake-pipeline;snakemake-workflow,a Snakemake version of distiller - the Open2C Hi-C mapping workflow
+snakemake-workflows/rna-longseq-de-isoform,5,2026-08-26,differential-expression;gene-annotation;isoform-quantification,long read differential expression analysis and splice variant analysis
+CVUA-RRW/FooDMe,4,2024-09-19,ngs;ngs-pipeline;metabarcoding;targeted-sequencing;snakemake;food-monitoring;public-health;food-authenticity;workflow;pipeline;bioinformatics,"A reproducible and scalable snakemake workflow for the analysis of DNA metabarcoding experiments, wi…"
+TMs-code/phagefactor,4,2026-11-29,curation-tool;phage-genomics;structure-prediction,Structure-aware functional annotation of phage genomes.
+bheimbu/annoSnake,4,2026-11-04,,Snakemake workflow for taxonomic and functional annotation of metagenomes and metagenome-assembled g…
+friendsofstrandseq/ashleys-qc-pipeline,4,2024-06-18,bioinformatics;pipeline;preprocessing;sequencing;snakemake;strand-seq;quality-control;genomics,Strand-Seq Quality Control Pipeline based on ashleys-qc
+mkrg01/genome_assembly_pipeline,4,2026-11-10,,An integrated pipeline for eukaryotic genome assembly and gene annotation
+niekwit/smallRNA-seq,4,2026-11-06,,Snakemake workflow for small RNA-seq analysis
+snakemake-workflows/dna-seq-mtb,4,2026-10-29,,A flavor of https://github.com/snakemake-workflows/dna-seq-varlociraptor preconfigured for molecular…
+tahiri-lab/aPhyloGeo-pipeline,4,2023-06-01,fasttree;neighbor-joining;phylogenetics;phylogeography;raxml;robinson-foulds;sliding-windows;workflow,"Phylogeographic workflow using sliding-windows, RAxML-NG and FastTree"
+EichlerLab/ONT_pipelines,3,2024-03-07,,No description available.
+FeelLiao/rna-seq-std,3,2025-08-16,rna-seq;rna-seq-analysis;snakemake,RNA-Seq analysis workflow based on snakemake
+MPUSP/snakemake-bacterial-rnaseq-processing,3,2026-09-22,bioinformatics;bioinformatics-pipeline;computational-biology;conda;rnaseq-pipeline;snakemake;workflow;rnaseq;biosciences;snakemake-workflow,A Snakemake workflow for the processing of short read rnaseq data in bacteria.
+SchlossLab/mothur-snakemake-workflow,3,2023-02-09,16s-rrna;mothur;snakemake,Snakemake template for microbial amplicon sequence analysis with mothur.
+ausswal/PromEvo,3,2026-10-22,,"PromEvo is a pipeline to analyze core, proximal promoter elements, nucleotide composition, CpG islan…"
+clami66/AF_server,3,2023-01-02,,No description available.
+fiberseq/fiberseq-smk,3,2023-07-03,,Snakemake pipeline for processing fiberseq data
+modelblocks-org/module_area_potentials,3,2026-11-06,,Geospatial analysis to determine available land area for energy infrastructure
+niekwit/atac-seq,3,2026-11-20,atac-seq;bioinformatics-pipeline;snakemake-workflow,Snakemake workflow for ATAC-seq
+niekwit/methyl-seq,3,2026-09-24,bioinformatics;bisulfite-sequencing;dna-methylation;em-seq;snakemake;snakemake-workflow;wgbs,Snakemake workflow for EM-seq / bisulfite sequencing (WGBS) DNA methylation analysis
+niekwit/rna-seq-star-deseq2,3,2026-06-25,,Snakemake workflow for RNA-Seq differential transcript analysis using STAR/Deseq2
+richardstoeckl/QCforSeqCode,3,2025-04-22,,Snakemake Pipeline to check the requirements for a prokaryotic assembly to be included in the SeqCod…
+sandragodinhosilva/melange,3,2023-05-17,genomics;snakemake-workflows;snakemake;workflow,Melange - Snakemake workflow for genome annotation
+snakemake-workflows/cyrcular-calling,3,2024-10-30,,A Snakemake workflow for ecDNA detection in Nanopore or Illumina sequencing reads derived from DNA s…
+ChaissonLab/SegDupAnnotation2,2,2025-12-12,,Count gene duplications.
+Crollo95/survhive-workflow,2,2025-03-20,benchmarking;machine-learning;snakemake;survival-analysis;survhive,Standardized Snakemake workflow for survival analysis using SurvSet datasets and SurvHive models. Su…
+ETH-NEXUS/gExcite_pipeline,2,2023-05-24,,single-cell Gene and AnTibody Expression pipeline
+FilippoGas/GeneProgramsProfiler,2,2026-11-04,,Characterize cell type specific gene program deregulations from scRNAseq datasets.
+MPUSP/snakemake-assembly-postprocessing,2,2026-09-16,apptainer;bacteria;conda;genome-assembly;genome-sequencing;microbes;pipeline;postprocessing;quality-control;snakemake-workflow;genomics,A Snakemake workflow for the post-processing of microbial genome assemblies.
+TRON-Bioinformatics/neorasp,2,2026-07-02,rna-seq;snakemake;splicing-derived-neoepitopes,NEOantigens from RNa-SPlicing
+Zilong-Li/array-imputation-workflow,2,2024-02-18,genotype-imputation;snakemake-workflows;snp-array,imputation workflow for array data using shapeit2 and impute2
+andyngh/noHiC-Snakemake,2,2026-11-22,bioinformatics;genome-assembly;pangenome;snakemake,A Snakemake reimplementation of noHiC - the personalized reference-guided contig scaffolding pipelin…
+gynecoloji/snakemake_ATACseq_spikein,2,2026-08-30,apptainer;atac-seq;atacseq;bioinformatics;deeptools;docker;epigenomics;reproducible-research;snakemake;spike-in-normalization;deseq2;differential-binding;peak-calling,"Reproducible Snakemake workflow for spike-in–normalized ATAC-seq — concatenated-genome alignment, MA…"
+niekwit/chip-seq,2,2026-05-13,,Snakemake workflow for ChIP-Seq analysis
+richardstoeckl/basecallNanopore,2,2026-09-21,,Snakemake Pipeline to automatically basecall Nanopore sequencing data with hybrid approach of simple…
+siplab-gt/control-of-latent-dynamics,2,2026-11-03,closed-loop-control;neuroscience;optogenetics;spiking-neural-networks,Everything needed to produce the core results of Feasible closed-loop stimulation for neural latent …
+snakemake-workflows/microsatellite-instability-detection-with-msisensor-pro,2,2026-02-10,,Best practices snakemake workflow for microsatellite instability (MSI) detection with msisensor-pro.
+snakemake-workflows/species-quantification,2,2021-12-20,,No description available.
+3d-omics/hg_genotype,1,2026-06-18,,No description available.
+ClavelLab/genome-assembly,1,2025-03-04,bacterial-genomes;genome-assembly;snakemake;snakemake-workflows,A Snakemake workflow assembling bacterial genomes according to the standard operating procedure in t…
+FilippoGas/HapScorer,1,2026-11-12,,Haplotype-resolved variant effect prediction
+IKIM-Essen/QC_pre_NextSeq,1,2026-06-11,,Workflow for short quality control of MiSeq sequencing data before sequencing on high throughput dev…
+IKIM-Essen/ResMAG,1,2026-06-18,,No description available.
+IMS-Bio2Core-Facility/GTExSnake,1,2021-10-28,bioinformatics;snakemake;reproducible-science;conda;singularity;multithreading;pipeline,A fully concurrent pipeline for querying transcript-level GTEx data in specific tissues
+IMS-Bio2Core-Facility/polya_liftover,1,2022-02-20,bioinformatics-pipeline;snakemake;cellranger;liftover;workflow;single-cell-rna-seq;reproducibility;python;shell;transcriptomics;fastqc;multiqc,A Snakemake Workflow for using PolyA_DB and UCSC LiftOver with CellRanger
+IMS-Bio2Core-Facility/single_snake_sequencing,1,2021-11-02,bioinformatics;snakemake;scrna-seq;reproducible-science;conda;singularity,A Snakemake workflow for standardised sc/snRNAseq analysis
+Jain-Joyce-Labs/snakemake-chipseq,1,2022-12-15,,Pipeline for processing ChIP-seq experiments. CURRENTLY IN ALPHA. Not ready for prime time.
+KasperSkytte/snakemake_savont,1,2026-11-06,,Minimalistic amplicon workflow for ONT data with ASVs generated by savont
+LiaOb21/FSP_assembly_benchmarking,1,2026-03-13,,No description available.
+MPUSP/snakemake-simple-mapping,1,2026-11-25,bowtie2;bwa-mem2;genomics;mapping;next-generation-sequencing;snakemake;snakemake-workflow;star-alignment;variant-calling,"A Snakemake workflow for the mapping of reads to reference genomes, minimalistic and simple."
+TLenfers/multispecies_mitochondrial_variant_analysis,1,2022-07-14,snakemake;reproducibility;mitochondrial-variants,This workflow performs a variant analysis on mitochondrial genomes using the bcftools variant caller…
+b-brankovics/bwa-gatk-fasttree-smkwf,1,2026-07-07,,Variant calling workflow for creating SNP phylogenies
+baerlachlan/smk-rnaseq-counts,1,2026-08-07,,Snakemake workflow for estimating read counts from RNA-seq data
+ethan-baldwin/braker3_annotation,1,2025-04-14,,A snakemake workflow for annotating genome assemblies with braker3
+fcaretti/SNPs_from_RNA,1,2025-12-11,,A Snakemake workflow to call variants (SNPs) from bulk RNA-seq samples
+frattalab/QAPA_snakemake,1,2024-07-31,,Snakemake pipeline to run QAPA and perform differential polyA site usage analysis
+gynecoloji/snakemake_ATACseq,1,2026-07-30,apptainer;atac-seq;deeptools;differential-accessibility;docker;epigenomics;footprinting;macs2;ngs;peak-calling;snakemake;tobias,End-to-end Snakemake ATAC-seq pipeline (spike-in-free): Bowtie2 → MACS2 → reproducible fixed-width…
+gynecoloji/snakemake_ChIPseq,1,2026-07-30,apptainer;chipseeker;deeptools;differential-binding;docker;epigenomics;homer;idr;macs2;motif-enrichment;peak-calling;snakemake,"Reproducible Snakemake ChIP-seq pipeline: Bowtie2 → MACS2 (narrow/broad, input/IgG control) → IDR & …"
+gynecoloji/snakemake_CutandRunseq,1,2026-07-30,chipseeker;cutandrun;deeptools;differential-binding;epigenomics;homer;motif-enrichment;peak-calling;quality-control;seacr;snakemake,Reproducible Snakemake workflow for paired-end CUT&RUN (no spike-in): MACS2 + SEACR peak calling wit…
+gynecoloji/snakemake_RNAseq,1,2026-08-07,apptainer;bioinformatics;docker;featurecounts;gene-expression;hisat2;multiqc;ngs;quality-control;rna-seq;salmon;snakemake;transcriptomics;workflow,"Containerized Snakemake workflow for RNA-seq: HISAT2 + featureCounts gene counts, Salmon transcript …"
+gynecoloji/snakemake_debug,1,2026-07-30,alignement;apptainer;blast;contamination-detection;kraken2;ngs;quality-control;snakemake,"Containerized Snakemake workflow that diagnoses why short-read samples align poorly — contamination,…"
+hreypar/felicidades,1,2023-10-03,,Repositorio para darle un pastel de cumpleaños a tus amix
+jjjoelle/learn_rna,1,2023-01-10,,No description available.
+jma1991/chromium,1,2021-08-12,snakemake,A Snakemake workflow to process scRNA-seq data from 10x Genomics
+juliawiggeshoff/AugusMake,1,2024-03-07,augustus;gene-prediction;reproducibility;rna-seq;snakemake;transcriptome-assembly;workflow,The AugusMake pipeline is a Snakemake-based workflow for generating gene annotations using the Augus…
+koesterlab/ngs-fastq-to-cram,1,2021-12-16,,Snakemake workflow for converting FASTQ files to self-contained CRAM files with maximum lossless com…
+lacklab/MuSTARRd,1,2023-02-15,bioinformatics;sequencing;starrseq;ngs;snakemake,(Analysis of Saturation) Mu(tagenesis) STARR(seq) d(ata)
+loganylchen/NanoRNAMod,1,2026-07-21,,No description available.
+mariaelf97/amplicon_sequencing_simulator,1,2024-08-02,,Amplicon read simulation pipeline
+merfre/Adaptive_Sequencing_Analysis_Workflow,1,2026-04-18,microbiome;nanopore;snakemake;adaptive-sequencing;bioinformatics;kraken2;metagenomics;reproducibility;taxonomy;workflow,"Snakemake workflow for ONT adaptive sequencing data integrating QC, taxonomy (Kraken2), rejected rea…"
+metagenome-atlas/metagenome-assembly,1,2024-06-25,,Workflow module for metagenome assembly
+modelblocks-org/module_powerplants,1,2026-10-05,energy;powerplant;statistics,Harmonised global powerplant data at any resolution 🏭⚡
+monagrland/MB_Pipeline,1,2024-05-21,,Metabarcoding Pipeline for Illumina Sequencing Data
+mrvollger/sd-divergence,1,2022-03-24,,No description available.
+nikostr/dna-seq-deepvariant-glnexus-variant-calling,1,2021-06-30,genomic-variant-calling;deepvariant;sciworkflows;snakemake;reproducibility,"A Snakemake workflow for variant calling with DeepVariant, and optionally joint variant calling usin…"
+schlesnerlab/multiconDEnrich,1,2025-07-10,,Workflow dervied form https://github.com/snakemake-workflows/rna-seq-star-deseq2 for multi condition…
+solida-core/dima,1,2024-11-21,snakemake;snakemake-workflows;genomics;bioinformatics;ngs-pipeline;workflows,Snakemake pipeline to map DNA datasets to a given reference genome using BWA MEM and Samtools.
+spjuhel/BoARIO-Sensitivity,1,2024-08-08,,Sensitivity Analysis of BoARIO
+tdayris/fair_gatk_mutect2,1,2025-03-17,fair;gatk-bestpractices;mutect2;reproducible-workflows;snakemake;snakemake-workflow;variant-calling,Snakemake workflow used to call germline and/or somatic variants with GATK Mutect2
+thomasmulvaney/snakemake-gromacs-workflow,1,2026-03-12,,No description available.
+varlociraptor/varlociraptor-methylation-evaluation,1,2026-11-12,,No description available.
+vembrane/vembrane-benchmark,1,2023-01-23,,benchmark workflow for vembrane paper
+vollgerlab/DSA-phasing,1,2026-02-18,,No description available.
+westerdijk-wm/smkwf-bwa-gatk-snpeff,1,2026-07-08,,"A snakemake workflow for mapping, variant-calling and annotating variants using SNPeff"
+westerdijk-wm/snakemake-mlsa-ani,1,2026-09-28,,Snakemake workflow for MLSA and ANI analysis
+wharvey31/denovo_sv_validation,1,2024-04-23,,Pipeline for validation of de novo SVs
+xin-huang/selscape,1,2026-10-08,balancing-selection;distribution-of-fitness-effects;natural-selection;population-genomics;positive-selection,Snakemake Workflow for Investigating Genomic Landscapes of Natural Selection
+AToL-Bioinformatics/genome-launcher-workflow,0,2026-11-12,,No description available.
+Addimator/compare_meth,0,2024-08-15,,No description available.
+Addimator/varlociraptor-copy-number-variants,0,2025-04-03,,No description available.
+Albinam1/bioinformatics_school,0,2022-07-13,,No description available.
+AllenInstitute/Bulk-RNA-Snakeline,0,2026-07-13,,No description available.
+AmberFu/snakemake_BAMmetrics_mosdepth,0,2022-11-08,,Sample QC - For generating BAM metrics using mosdepth
+ArsenaultResearch/RNAseq_Pipeline,0,2022-12-29,,Test pipeline for performing RNA-seq analysis with STAR from raw reads to counts files.
+ArsenaultResearch/windowRAxMLng,0,2024-07-05,,Generate a series of windowed phylogenies with associated metrics based on a .vcf input
+BesenbacherLab/bbq_pipeline,0,2025-02-28,,Snakemake workflow for the Better Base Quality (BBQ) tool
+Bioinflows-Bioversity-CIAT/ont-target-dna-variant-calling,0,2026-03-10,,A reproducible Snakemake pipeline for variant calling from multiplexed ONT targeted sequencing data …
+Bioinflows-Bioversity-CIAT/tm-shift_designer,0,2025-09-30,,A workflow intended to perform the design of tm-shift primers for genotype SNPs
+CAST-genomics/snakemake-gfa-complexity,0,2024-07-02,,No description available.
+CBIbigA/hicstuff_pipeline,0,2022-02-17,,hicstuff_pipeline
+CSB-IG/GSE167150_HiC_matrices,0,2025-03-27,,Workflow to run HiC-Pro on TNBC and Contralateral normal samples
+Cesconlab/ExomeSeq,0,2022-08-23,,No description available.
+DSiB-G2/G2-CovPipeline,0,2023-02-09,,An easy to use pipeline for assigning lineages to SARS-CoV-2 (COVID) Next-Generation Sequencing data…
+DustinMathia/aradopsis-drive,0,2026-01-19,,meiotic drive in aradopsis
+EloiseEsox/snakemake,0,2025-06-27,,No description available.
+EloiseIsobelPearce/snakemake-example,0,2025-09-04,,"During my time at Esox Biologics, I became confident using Snakemake to create streamlined MAG-assem…"
+FraSanvit/module_euro_transport,0,2026-11-20,,A module to prepare transport demand time series for Europe at configurable spatial and temporal res…
+GaspardR/snakemake-github-module-keyerror,0,2026-04-10,,No description available.
+Gmidtg21/bt7-9gmidtg,0,2024-11-08,,No description available.
+JAlvarezJarreta/community_gff3_validation,0,2026-04-01,,No description available.
+JeremyTournayre/Pipeline-Holoruminant-Meta,0,2025-10-14,,No description available.
+JoseFcoMH/af3_screening,0,2026-08-25,,A snakemake workflow for protein-protein interaction screening with Alphafast (mmseqs + Alphafold 3)
+JoyceS13/BEP_pipeline,0,2025-12-23,,No description available.
+KasperSkytte/snakemake_usearch,0,2026-03-24,,Simple snakemake workflow based on the usearch11 SOP
+KonstantinBurkin/cbai,0,2022-07-13,,No description available.
+Kratzcomycete/Fungal-Genome-Processing-Snakemake,0,2025-04-11,,No description available.
+LET19/snakemake-template,0,2024-08-20,,No description available.
+LinhHo/module_area_potentials,0,2025-06-30,,No description available.
+Louis-XIV-bis/NJ_tree_bootstrap,0,2024-11-12,,No description available.
+M-Jafarkhani/SampleSnakemake,0,2026-11-19,,No description available.
+MarieRiisgaard/snakemake_usearch_primertrim_and_subset,0,2025-12-18,,No description available.
+Matheusdras/Snakemake-template,0,2024-03-25,,No description available.
+MathiasEskildsen/ONT_RNA-seq_wf,0,2025-08-28,,Workflow for processing ONT RNA-seq data (direct cDNA and PCR cDNA sequencing kits) for differential…
+MethyleneBlues/Snake,0,2026-03-17,,No description available.
+NeuroGranberg/NODDIpipeline,0,2024-02-28,,No description available.
+Ovewh/ACP-haugvaldstad-et-al-2025,0,2025-08-25,,"Source code for the analysis related to Haugvaldstad et al 2025, ACP"
+Ovewh/Climaso,0,2023-05-03,,The CLimate IMpact of AeroSOls: forcing and feedbacks
+Phlya/C-integration-mapping,0,2023-03-17,,[wip] mapping integration sites of defined sequences using Hi-C-like data
+Phlya/distill-reorder-C,0,2025-07-03,,snakemake workflow to analyze Hi-C-like data for multiple versions of the reference genome
+Phlya/tagmap,0,2026-08-12,,Map insertions of transopable elements using tagmentation
+Princeton-LSI-ResearchComputing/hifi-assembly,0,2023-12-19,,Assemble HiFi reads from PacBio
+RaphaelAngerbauer/snakemake_template,0,2024-05-24,,No description available.
+Sadia12345/Thesis-BMI-Prediction-Snakemake,0,2026-04-26,,Reproducible Snakemake workflow for predicting BMI from human gut microbiome profiles using machine …
+SamBryce-Smith/LAPA_snakemake,0,2025-07-01,,Snakemake pipeline to run LAPA (UNDER CONSTRUCTION)
+Sara-Morsy/metaomic-workflow,0,2022-12-25,,No description available.
+SarahSaadain/Single_Copy_Gene_Selector,0,2026-05-15,,This repository contains a Snakemake pipeline which can be used to determine the best SCGs for aDNA …
+ShaolinXU/snakemake_repo,0,2025-04-28,,No description available.
+SiYangming/isoseq.smk,0,2026-10-05,,No description available.
+SiYangming/nanoseq.smk,0,2026-10-05,,Snakemake Direct RNA-seq (DRS) workflow from bioskills modules; no ORF prediction
+SiYangming/riboseq.smk,0,2026-10-03,,Snakemake workflow for Ribo-seq (RPFs + Totals + Downstream)
+SichongP/atac-seq,0,2022-05-05,,Snakemake workflow for ATAC-seq analysis
+Siffreya/MKD_eDNA_biodiversity,0,2026-07-22,,No description available.
+SilasK/Metagenome-Profile,0,2025-05-07,,No description available.
+SilasK/Metagenome-QC,0,2024-07-05,,Snakmake-workflow for qc
+SilasK/Snakebread,0,2024-07-05,,No description available.
+SilkeAllmannLab/pacbio_snakemake,0,2022-06-28,,A Snakemake pipeline to go from raw .subreads.bam PacBio ISO-Seq to assembled mRNA isoforms (FASTA f…
+SilvanCodes/1001_genomes_analysis,0,2025-12-03,,No description available.
+SilvanCodes/ag-wiehe-ndm,0,2026-01-22,,No description available.
+SveTho/base,0,2025-06-25,,No description available.
+SveTho/bcl2fastq2_workflow,0,2024-08-14,,No description available.
+SveTho/merge_fastqs,0,2025-01-22,,merge fastq based on unit sheet
+TidballLab/SNP-Cas13d-Selector,0,2025-08-21,,No description available.
+UpalabdhaD/snakemake_wf_skeleton,0,2024-01-17,,No description available.
+WHops/triopull-asm,0,2024-04-12,,"A snakemake workflow for pulling reads out of a trio of bamfiles, and making a local assembly using …"
+WanlinLi2021/demo,0,2023-01-27,,No description available.
+Wheeler-Lab/InDelCoordinateCorrection,0,2023-06-23,,No description available.
+Xavster838/assembly_validation,0,2021-09-09,,No description available.
+Xavster838/coreDupGraph,0,2022-06-23,,No description available.
+Xavster838/downstream_isoseq_process,0,2025-08-07,,process aligned isoseq libraries to: 1. identify consensus gene models ; 2. compare gene model maint…
+Xavster838/get_and_annotate_locus,0,2022-07-19,,No description available.
+Xavster838/run_NucFreq,0,2022-05-09,,No description available.
+Yegberink/euro_building_heat_supply,0,2026-09-14,,No description available.
+Yegberink/geothermal_research_1,0,2026-10-28,,No description available.
+Yegberink/module_euro_geothermal,0,2026-10-28,,No description available.
+Yegberink/module_heat_rasters,0,2026-09-04,,No description available.
+abbyevewilliams/vc-pipeline,0,2026-11-25,,A pipeline for variant calling with GATK.
+abrahanhernandez/scWGA,0,2026-05-25,,No description available.
+adrisede/Isoseq_smk_min,0,2026-03-05,,Pipeline for MAS-Seq processing skipping clustering step
+aekrylova/scPASU,0,2025-11-10,,No description available.
+alexhbnr/contig_simulation,0,2023-11-10,,No description available.
+alzel/refseq_pipeline,0,2024-08-23,,No description available.
+ammaraziz/voi,0,2026-04-23,,A pipeline based on the Nextstrain for viral outbreak investigations
+ampregnall/Hernia-Meta-GWAS,0,2026-11-23,,No description available.
+arwisyah/snakemake_rna_vc_docker_reproduce,0,2024-05-25,,No description available.
+aryazand/call_tss,0,2026-04-03,,a snakemake workflow that uses BAM/CRAM files from nascent RNA sequences to call Transcription Start…
+aryazand/fastq-process-align,0,2026-04-21,,snakemake based pipeline for processing and mapping fastq files
+aryazand/genome_browser_workflow,0,2026-04-02,,No description available.
+aryazand/proseq_workflow,0,2026-01-29,,A workflow for processing and analyzing proseq data
+aryazand/rnaseq_to_genome_annotation,0,2026-01-15,,Use RNA-seq data to annotate genome
+b-brankovics/smkwf-STRAf-typing,0,2026-11-23,,Snakemake workflow for STRAf typing Aspergillus fumigatus genome assemblies
+b-brankovics/smkwf-oligo-screening,0,2026-09-21,,Snakemake workflow for screening olignucleotide anealing sites and identifying PCR amplicon regions
+babasaraki/NSIB,0,2026-05-26,,No description available.
+babasaraki/snakemake-workshop-NBIS,0,2026-05-26,,No description available.
+baerlachlan/smk-rnaseq-gatk-variants,0,2024-08-22,,Snakemake implementation of the GATK best-practices workflow for RNA-seq short variant discovery
+bakerwm/snakemake-rnaseq-star,0,2023-12-26,,Snakemake workflow for RNAseq using STAR and DESeq2
+belowlab/ukbb-phecode-mapping,0,2024-02-01,,Snakemake pipeline for reproducibly mapping the ICD codes in UK Biobank datasets to Phecodes
+bethanyyk/DENV_simulations,0,2024-09-05,,No description available.
+broomej/serpent-DEFUNCT,0,2025-10-27,,No description available.
+brunosate21-a11y/Metabolic-Modeling-Workflow.,0,2026-06-16,,No description available.
+brunosate21-a11y/codigo-sem-commit,0,2026-05-27,,No description available.
+calliope-project/module_road_transport,0,2025-07-08,,A module to compute road transport timeseries and yearly values.
+cecivale/snakemake-phylo-beast2,0,2026-04-17,,Snakemake workflow to run beast2 analysis with genetic sequences
+charleshefer/snakemake-workflow-template,0,2024-07-30,,Template from Snakemake
+cjgunnar/snake-dreem,0,2023-02-03,,"SnakeMake workflow for DREEM, the clustered MaPseq analysis"
+clarajegousse/hanoxy,0,2022-05-26,,No description available.
+cmc-aau/nanopore_16Samp,0,2025-06-05,,Snakemake workflow to process 16S nanopore amplicon sequences (of any length) and produce an abundan…
+cmc-aau/snakemake_project_template,0,2026-10-06,,Testing snakemake
+cmkobel/smktest,0,2024-04-25,,No description available.
+crs4/fair-crcc-get-data,0,2022-10-27,,No description available.
+davelunt/NemaTree,0,2026-09-15,,Analysis workflow for root-knot nematode rRNA
+davelunt/badseqs,0,2024-06-19,,testing programs with fasta poison files
+davelunt/mmseqs,0,2025-04-04,,snakemake workflow for mmseqs2
+davidlorenz/snakemake-workflow-template,0,2022-04-20,,https://github.com/snakemake-workflows/snakemake-workflow-template
+dawidkrzeciesa/dna-seq-cnv,0,2023-08-30,,No description available.
+dbespiatykh/TBvar,0,2023-01-26,barcoding;mycobacterium-tuberculosis;snakemake;variant-calling,Variant detection and lineage barcoding of Mycobacterium tuberculosis
+deleopemipo001-yachty/snakemake-rnaseq-de,0,2026-11-27,,No description available.
+delpropo/TidballLab-SNP-Cas13d-Selector,0,2025-08-21,,A flexible pipeline for identifying heterozygous SNPs in CDS and 3′ UTR regions and selecting the op…
+deyuanyang92-dev/wgs_skim,0,2026-10-30,,No description available.
+dlaehnemann/create-ecdna-testing-data,0,2025-02-12,circular-dna;ecdna;illumina-sequencing;nanopore-reads;snakemake;workflow;simulation,A Snakemake workflow for creating testing data for ecDNA analysis workflows: long reads (Nanopore wi…
+dlaehnemann/create-quant-seq-testing-dataset,0,2024-01-26,,A Snakemake workflow for (reproducibly) creating a QuantSeq 3’ mRNA testing dataset that is both sma…
+dlaehnemann/create-sv-ci-testing-dataset,0,2023-10-27,,"a mini snakemake workflow to produce structural variant testing dataset small enough for CI systems,…"
+dlaehnemann/demo-standardized-workflow,0,2024-03-07,,No description available.
+dlaehnemann/evaluate_varlociraptor_purity_estimation,0,2024-02-06,,A little snakemake workflow to evaluate the varlociraptor subcommand estimate contamination.
+dlaehnemann/rna-seq-conservative-fold-change-without-replicates,0,2025-05-02,,snakemake workflow to determine conservative fold changes between transcriptomic samples when no bio…
+dlaehnemann/wgs-mosdepth-maftools-copy-numbers,0,2025-06-20,,Determine segmental copy numbers from mapped whole genome sequencing data (SAM/BAM/CRAM) using mosde…
+drifter089/pypsa-workflow,0,2023-06-09,,No description available.
+elsamah/ExomeSeq,0,2024-06-21,,No description available.
+elsamah/ExomeSeq_wNorm,0,2022-01-06,,No description available.
+emilymlayton/variant_calling_snakemake,0,2026-04-28,,No description available.
+emmaewade/pangenome-workflow,0,2023-06-25,abyss;bioperl;pangenomics;roary;snakemake;microbial-genomics,A Snakemake workflow for microbial pangenomics analyses.
+ethan-baldwin/hybpiper_astral_pipeline,0,2025-04-20,,A snakemake pipeline to use hybpiper and ASTRAL to get a species tree from a set of reads.
+ezherman/example-workflow,0,2023-12-21,,No description available.
+flo-schu/pymob-workflow,0,2026-02-18,,"Snakemake workflow for running end-to-end parameter inference, including customizable reporting"
+fmi-basel/ggiorget_ms2analysis,0,2024-11-14,,No description available.
+gabora/snakemake_template,0,2023-05-05,,template folder structure
+gabrielfranco89/fastq_to_ucram,0,2026-04-01,,Transform fastq files to ucram to save space and keep all sequencing in a single file
+garrison-chen/SR-pipe,0,2023-11-22,,No description available.
+geeksville/astrosnake,0,2025-09-18,,"Sharable, extendable, automated astrophotography workflows"
+giacatxt/gatk,0,2023-05-10,,No description available.
+giacatxt/trimmomatic,0,2023-05-17,,No description available.
+gonzarizzo/globe_map,0,2024-09-05,,The aim of this repository is to practice on how to create a workflow that allows automatic creation…
+guyer/slurm_conda_glitch,0,2024-12-17,,Minimal Reproducible Example of snakemake slurm executor plugin not handling conda environments
+gynecoloji/snakemake_scstseq,0,2026-09-09,,No description available.
+harrymatthews50/sankemake-containerisation-test,0,2025-09-03,,No description available.
+hreypar/containers_test,0,2023-10-13,,Test running rules in a container
+hzi-bifo/phylogeny-of-single-cells,0,2025-03-24,,snakemake workflow for the phylogenetic reconstruction of single cell lineages from multiple displac…
+hzi-bifo/snakemake-workflow-univec-removal,0,2022-02-03,,A small Snakemake workflow to remove contaminating vector sequences from raw sequencing data using U…
+isaacvock/PROseq_etal,0,2026-04-30,,"PRO-seq + ChIP-seq pipeline, with potential NET-seq/ATAC-seq/etc. extensions"
+jackieduckie/methylation-capture,0,2023-12-06,,No description available.
+jianhong/pairedtag,0,2023-07-19,,A snakemake workflow for single-cell multiomic data analysis pipeline
+jjjermiah/snakemake_template,0,2024-04-08,,No description available.
+jma1991/arrays,0,2026-01-02,microarray,A Snakemake workflow to analyse Affymetrix expression arrays
+jma1991/rnaseq,0,2021-07-11,rnaseq;snakemake,A workflow for RNA-seq analyses in Snakemake
+jnnr/module_energy_system_europe,0,2026-11-12,,No description available.
+johnne/map_metaT,0,2022-03-28,,Snakemake workflow to map and quantify metatranscriptomic data using a metagenome reference
+johnne/mytestworkflow,0,2026-05-25,,No description available.
+joyling93/sc10x_wf,0,2025-04-15,,No description available.
+jsquaredosquared/novocraft-sv-benchmarking,0,2026-03-10,sv-calling;novoalign,Comparing performance of SV callers when using NovoAlign vs other aligners.
+kaminosekai54/snakemakeTest,0,2023-03-13,,No description available.
+karltayeb/laplace-bfs,0,2025-08-27,,A systematic comparison of Bayes factor approximations
+kevinrue/snakemake-cellranger-count,0,2025-11-06,,No description available.
+kevinrue/snakemake-cncb-2024,0,2024-11-20,,No description available.
+kevinrue/snakemake-cncb-3,0,2024-12-02,,Third version of the pipeline
+kevinrue/snakemake-cncb-ensembl-2024,0,2026-07-07,,No description available.
+khersameesh24/snakemake-workflow-template,0,2023-06-23,,A template repo for a snakemake project
+knutdrand/bionumpy-benchmarks,0,2022-08-22,,Snakemake workflow for running benchmarks for bionumpy
+koesterlab/rossi-ips-dmr,0,2026-03-11,,Calling and plotting of differentially methylated regions between two or more biological samples in …
+kpalin/ONT_hg_somatic,0,2023-09-25,,Somatic variant calling for ONT WGS cancer data
+kreczko/cms-public-tutorial-snakemake,0,2024-04-04,,No description available.
+kvntrc/snakemake_template,0,2022-09-21,,No description available.
+lacklab/epens-snakemake,0,2024-11-18,,Snakemake pipeline for the analysis of ePENS (ChIP-exo) data
+lasyaa418/control-of-latent-dynamics,0,2026-04-10,,COLD submodule integration
+liezeltamon/single-cell-preprocess,0,2026-05-16,,A Snakemake pipeline for processing 10X single-cell data
+loganylchen/NanoInsight,0,2025-09-07,,No description available.
+loganylchen/RNA-seq-analysis-pipeline,0,2026-01-10,,No description available.
+loganylchen/prep-bonito-training-data,0,2025-02-26,,No description available.
+loganylchen/prep_mix_data,0,2024-06-11,,No description available.
+loganylchen/prep_public_nanoporeDRS_data,0,2025-02-26,,No description available.
+loganylchen/snakeRIP,0,2023-11-16,,No description available.
+loganylchen/snakemake-epitranscriptome,0,2024-09-13,,No description available.
+loucerac/bps-workflow,0,2026-11-08,,No description available.
+lparsons/pf15-smallrna-rseto,0,2024-05-22,,"Pf15 Small RNA-Seq analysis for Murphy Lab - Renee Seto Apr 2, 2024"
+ltalignani/evo-shave,0,2026-07-23,,DNAseq pipeline
+lueong1/cfdna_methylation_public,0,2025-10-28,,No description available.
+manuelphilip/Single-cell-analysis-Snakemake-workflow,0,2024-06-14,cellranger;seurat;single-cell;celltype-identification;differential-expression,A Snakemake workflow for analysing single cell data obtained from Cell ranger platform using Seurat …
+markschl/uvsnake,0,2024-11-20,,USEARCH/VSEARCH-based pipeline for amplicon data processing
+martykardos/asacphus_fire_frogs,0,2026-07-20,,Genomic analysis of Ascaphus thermal tolerance
+massiddamt/rna_vc_docker,0,2023-03-05,pipeline;rnaseq;snakemake-workflow,A Snakemake pipeline for RNA Seq Variant Calling
+matinnuhamunada/interproscan_helper,0,2023-01-20,,A snakemake pipeline to run interproscan locally
+mbquashie/tm,0,2023-12-13,,No description available.
+mdondrup/admixture_simulation,0,2025-11-21,,No description available.
+mdondrup/admixture_workflow,0,2025-05-31,,No description available.
+mdondrup/divergence_time,0,2025-05-31,,No description available.
+mdondrup/gromacs_workflow,0,2025-09-18,,No description available.
+mdondrup/mytemplate_wf,0,2025-10-23,,No description available.
+mdondrup/ras_meta_transcriptomics,0,2026-05-21,,No description available.
+mdondrup/sealice_assemblies,0,2025-09-16,,No description available.
+mdondrup/test,0,2024-08-22,,No description available.
+mdondrup/yeast_variantcalling,0,2025-11-05,,A snakemake workflow for variant calling yeast samples with GATK
+merfre/Hull_Microbiome_Cluster_Workflow,0,2024-05-27,,"Snakemake workflow for microbiome research cluster analysis using fastp, Kraken2, and BIOM."
+merfre/MMCAW,0,2026-04-18,metagenomics;microbiome;snakemake;taxonomic-assignment;bioinformatics;blast;kraken2;nanopore;reproducibility;taxonomy;workflow,Reproducible Snakemake workflow for ONT metagenomic microbiome analysis with multi-tool taxonomic as…
+metagenome-atlas/metagenome_instrain,0,2025-05-14,,No description available.
+milesroberts-123/custom-rag-cli,0,2026-11-10,,playing around with ollama and llama index to pass files to an LLM
+milesroberts-123/poolseq-kmers,0,2026-05-18,,simulation workflow testing approaches to analyzing k-mers in poolseq data
+milesroberts-123/slim-sweep-cnn,0,2026-09-30,evolutionary-biology;machine-learning;population-genetics,A workflow to simulate selective sweeps in SLiM and turn the results into images
+modelblocks-org/geospatial_shapes_test_bench,0,2026-06-19,,Helper workflow to create a set of reusable country shape files to test modules with.
+modelblocks-org/module_co2stop_cdr,0,2026-07-09,carbon-dioxide-removal,A module to aggregate European CDR potential from the CO2Stop dataset into flexible spatial resoluti…
+modelblocks-org/module_demand_electricity,0,2026-09-25,energy-demand;energy-modelling,"A module to prepare demand profiles for Europe at arbitrary spatial resolution, based on ENTSO-E his…"
+modelblocks-org/module_euro_building_heat,0,2026-11-05,,This module prepares time series of heat demand and heat supply technologies for buildings in Europ…
+modelblocks-org/module_euro_gas_grid,0,2026-10-05,energy;natural-gas;statistics,A module to create disaggregated gas grid networks and H2 retrofits for European countries.
+modelblocks-org/module_euro_industry,0,2026-11-10,,No description available.
+modelblocks-org/module_hydropower,0,2026-10-19,,Calculate hydropower inflow timeseries around the globe 🌊
+mpitz123/RNA_seq_alignment,0,2026-11-05,,Preparation and alignment of RNA_seq paired-end data with Hisat2 and Picard and counting with HTseq
+mukherjeelab/CLIPs4U,0,2024-07-12,,Snakemake workflow for PAR-CLIP data analysis
+mushu-bytes/scelect,0,2024-06-14,,Snakemake Pipeline for S(c)electing Normalization and Integration Methods for Single Cell Analysis
+mynameisdidit/UTS_Bioinformatika_SV-Callers,0,2024-05-31,,No description available.
+nate-d-olson/adotto-smk,0,2023-10-09,,A snakemake based pipeline to build Adotto TR databases
+nate-d-olson/defrabb,0,2023-01-10,,Development Environment For Assembly Based Benchmarks
+nate-d-olson/giab-stvar-curation-table,0,2025-03-06,,No description available.
+nate-d-olson/giab-sv-external-eval,0,2024-11-18,,No description available.
+niekwit/eCLIP,0,2026-10-05,,Snakemake workflow for eCLIP and related experiments
+niekwit/gps-orfeome,0,2025-05-30,bioinformatics;protein-stability;snakemake;snakemake-workflow,Snakemake workflow for GPS-ORFeome screens
+niekwit/partridge-workflow,0,2026-10-23,,Snakemake workflow for PARTRIDGE
+niekwit/rna-seq-star-rmats,0,2026-07-22,,Snakemake workflow for splicing analysis of RNA-seq data using rMATS
+nikostr/read-mapping,0,2025-11-25,,"Snakemake module for read mapping using BWA-MEME, pbmm2 or minimap2. Experimental."
+nixonlab/HERV_um_mets,0,2023-03-20,,HERV analysis in UM metastasis
+nixonlab/snakemake_rule_library,0,2023-01-09,,A place to share generic best practices rules for the lab
+ntnn19/combflow,0,2026-08-19,,snakemake workflow to run combfold
+ntnn19/gaptrick-af_unmasked,0,2026-09-14,,Workflow for multimeric templated-based structure prediction
+omidalam/can_vac,0,2022-08-20,,A Snakemake pipeline for SNV detection in cancer samples
+orthanq/orthanq-hla-quantification,0,2025-10-07,,A Snakemake workflow for typing and quantifying HLAs using Orthanq.
+osvaldoreisss/rnaseq_analysis_kallisto_deseq2,0,2022-06-27,,No description available.
+panguangze/trio_call_phase_pipeline,0,2022-09-07,,No description available.
+panta-123/moller-prompt-workflow,0,2025-07-08,,No description available.
+percyfal/tswf-smk,0,2024-08-21,,Tree sequence workflow
+petroskilp/clustromics,0,2025-06-17,,No description available.
+plycrsk/rna-seq-star-deseq2,0,2022-01-18,,No description available.
+poloarol/snakemake-methylseq,0,2023-10-16,,A snakemake pipeline to process methylation data obtain through bisulfite and enzymatic methyl seque…
+r1cheu/gnnotator,0,2025-07-14,,genome annotation workflow
+r1cheu/imputation,0,2026-10-13,,imputation pipeline for low-coverage sequencing in hybrid rice
+rabiafidan/pure-faf,0,2026-11-24,cancer-genomics;ffpe;variant-filtration,Formalin artefact filtering of tumour sample VCF files
+rcavalcante/test_snakemake_pipeline,0,2023-11-02,,No description available.
+recervictory/rna-seq-test,0,2023-04-03,,RNA seq Pipeline
+regevs/tadpoles,0,2024-05-15,,Workflow to detect recombinant reads from long read sequencing data
+regulatory-genomics/hic_sm,0,2026-07-08,,No description available.
+rglez/bflow-smk,0,2026-04-05,,Snakemake workflow to run BBFlow
+richardstoeckl/prokanota,0,2025-12-05,,prokanota - Flexible pipeline for prokaryotic annotation
+rmFlynn/DRAM_testing_pipline,0,2022-05-06,,"No one has time to test all the ways dram is used least of all me, so this pipeline will do it for m…"
+rmFlynn/dram_validataion_pipline,0,2022-10-18,,No description available.
+rmFlynn/snakemake_example,0,2022-07-12,,No description available.
+rnsherpa/TLand-predict,0,2026-11-03,,Snakemake pipeline to create input feature tables and run predictions with TLand
+robingarcia/test_snake,0,2023-04-18,,Einfach nur zum test.
+rochevin/RNA-seq-from-SRR-single,0,2022-02-15,,No description available.
+rodolfobrandao8/Snakemake-Mag-Annotation,0,2026-06-14,,No description available.
+sanjaysgk/WES_RNA_Pipeline,0,2025-09-25,,No description available.
+scholl-lab/sm-calling,0,2026-10-20,,No description available.
+seankmartin/atn-sub-lfp-workflow,0,2023-03-10,,Working with snakemake for analysis of SUB LFP
+seung1yoo/snakemake-s3-prototype,0,2022-09-06,,No description available.
+sgallegosperez8/practice,0,2026-03-22,,No description available.
+shahcompbio/bambu-smk,0,2025-05-16,,Snakemake workflow for transcript assembly with Bambu
+shahcompbio/proteomegenerator-smk,0,2025-02-17,,Snakemake workflow for proteomegenerator Isabl app
+shahcompbio/transdecoder-smk,0,2025-02-17,,snakemake pipeline for transdecoder
+simonmoulds/decadal-prediction-data-preparation,0,2022-08-23,,No description available.
+simonmoulds/gwm-analysis,0,2022-11-02,,No description available.
+simonmoulds/india-crop-atlas,0,2024-08-16,,No description available.
+simonmoulds/jules-ganges-data-preparation,0,2022-11-02,,No description available.
+simonmoulds/jules-mosart,0,2022-11-07,,No description available.
+simonmoulds/subseasonal-flood-prediction,0,2024-08-02,,No description available.
+simonmoulds/uk-decadal-flood-prediction,0,2023-01-31,,No description available.
+simonmoulds/uk-decadal-flood-prediction-lstm,0,2022-09-01,,No description available.
+simonmoulds/us-streamflow-prediction,0,2022-09-13,,Experiments on deep learning for streamflow prediction in the US
+sims-lab/snakemake-cncb-genetic-demultiplexing,0,2025-08-13,,No description available.
+sims-lab/snakemake-cncb-index-ensembl-genome,0,2025-07-23,,No description available.
+snakemake-workflows/calculate-codon-usage,0,2026-11-02,,"Standardised Snakemake workflow for calculating codon usage statics of coding sequences, including t…"
+snakemake-workflows/cellranger-count,0,2025-10-14,,A Snakemake workflow for counting single cell RNAseq (scRNA-seq) data with Cell Ranger (Cell Ranger …
+snakemake-workflows/cellranger-multi,0,2026-07-27,,A Snakemake workflow for preprocessing single cell RNAseq (scRNA-seq) data with cellranger multi (…
+snakemake-workflows/dna-seq-short-read-circle-map,0,2025-06-11,,A snakemake workflow for calling extrachromosomal circular DNA in Illumina short-read sequencing dat…
+snakemake-workflows/effect-size-estimation,0,2025-12-01,,"Generic, uncertainty aware, parameter free effect size estimation"
+snakemake-workflows/read-alignment-pangenome,0,2026-03-10,,Standardized snakemake workflow for aligning sequencing reads to a pangenome.
+snakemake-workflows/rna-seq-xengsort,0,2026-09-25,,A standardized Snakemake workflow to separate host and graft sequencing reads from RNAseq data using…
+snakemake-workflows/single-cell-counts-preprocessing,0,2026-10-19,,A standardised Snakemake workflow for preprocessing of single-cell RNAseq count data following singl…
+snakemake-workflows/star-arriba-fusion-calling,0,2026-04-09,,A standardized snakemake workflow to map RNAseq reads with star and call fusions on the resulting al…
+solida-core/astra,0,2024-11-21,,Snakemake pipeline to performs Variant Calling (with DeepVariant) and Variant Annotation (with VEP…
+solida-core/musta,0,2026-11-08,,"MUSTA: a modular pipeline to detect, classify and interpret mutations in cancer"
+spjuhel/BoARIO-MRIOT-Tools,0,2026-03-03,,Pipelines to parse and aggregate MRIOT data for BoARIO
+spjuhel/Climada_TC_TCSurge_Generation,0,2026-11-11,,Generating consistent TC and TC Surge hazard set event using Snakemake and CLIMADA
+spraeger/mutational-patterns-analysis,0,2026-01-20,,Mutational signature analysis with Bioconductor package ‘MutationalPatterns’
+t-i-r/snakemake-workflow-template,0,2022-06-12,,Template to create skeleton for snakemake
+tavareshugo/smk-indexer,0,2026-08-11,,Snakemake workflow for indexing reference genomes
+tbenavi1/RetroDetector,0,2022-06-09,,A pipeline for identifying fixed and segregating retrocopies from short- and long-read whole genome …
+tdayris/fair_bowtie2_mapping,0,2024-12-13,bowtie2;multiqc;sambamba;snakemake;snakemake-workflow;snakemake-wrappers,"Align reads over a reference genome, filter aligned-reads, and mark duplicates"
+tdayris/fair_cnv_facets,0,2024-12-09,,Snakemake workflow designed to call CNV using Facets
+tdayris/fair_fastqc_multiqc,0,2024-12-13,fair;fastqc;fastqscreen;reproducible-workflows;snakemake,Perform basic QC over sequenced data
+tdayris/fair_genome_indexer,0,2025-07-01,ensembl;fair;snakemake;snakemake-workflow;snakemake-wrappers,"Download and index Ensembl sequences and annotations, remove non-canonical chromosimes, remove low T…"
+tdayris/fair_macs2_calling,0,2025-03-07,bowtie2;homer;macs2;sambamba;snakemake;snakemake-workflow;snakemake-wrappers,Snakemake workflow used to call peaks with Macs2
+tdayris/fair_rnaseq_salmon_quant,0,2025-02-05,fair;rnaseq-pipeline;snakemake;snakemake-workflow;reproducible-science,Snakemake workflow designed to perform RNASeq transcrpotime expression estimation with Salmon
+thomasbtf/sars-cov-2-wbe,0,2021-12-01,sars-cov-2;lineage;abundance;wastewater,Quantifying SARS-CoV-2 lineage abundances in wastewater.
+tmweiskittel/serpent-methylation-pipeline-cloud,0,2025-10-28,,EMseq Alignmet with Cloud
+tmweiskittel/tmw_align_emseq,0,2026-08-12,,No description available.
+tmweiskittel/tmw_analysis_emseq,0,2026-09-08,,No description available.
+trickovicmatija/kingfisher_workflow,0,2022-11-09,,This is a workflow that allows you to download whole projects and metadata with kingfisher. Addition…
+tud-mchen6/module_gh2_prod,0,2026-08-27,,No description available.
+ubercomrade/cut_and_run_analysis,0,2023-10-11,,No description available.
+usnistgov/giab-defrabb,0,2024-02-02,,Genome In A Bottle Development Framework for Assembly Based Benchmarks
+valentynbez/FuncMi,0,2023-01-19,,No description available.
+vince-fang/basic,0,2024-10-31,,No description available.
+vince-fang/test,0,2024-10-31,,No description available.
+vivekbibs/pipeline_template,0,2024-04-03,,No description available.
+vjcitn/rnaseqSnake,0,2025-09-01,,demonstration snakemake repo for use with rnaseqGene workflow of Bioconductor
+vkpat/short-read-mapping-and-QC-snakemake-pipeline,0,2024-09-11,,No description available.
+vojdam/idat_to_graph,0,2026-03-09,idat;illumina;methylation;methylation-analysis,A Snakemake workflow for creating graph visualizations of DNA methylation data.
+votti/snakemake-demo,0,2025-04-17,,A demo for snakemake exmaple for the bionformatic meeting
+votti/snakemake-renv-quarto,0,2024-06-19,,"An example repository for combining snakemake, renv and quarto"
+watronfire/Gloucester,0,2024-10-29,,Workspace for phenotype-genotype comparison of Vibrio cholerae
+weizhu365/snakemake_template_test,0,2024-07-11,,Test
+xiayh17/benchmark_scomatic,0,2024-01-24,,a benchmakr. start from the scomatic
+yeyuan98/rna_fish_analysis,0,2022-09-12,,RNA-FISH analysis snakemake workflow
+zhongmicai/mosaicatcher-pipeline,0,2023-12-14,,Structural variant calling from single-cell Strand-seq data
+zhuakexi/dna-seq-gatk-variant-calling,0,2026-01-22,,No description available.
+zifornd/arrays,0,2022-12-30,snakemake;microarray,A Snakemake workflow to analyse Affymetrix expression arrays
+ziyaipek/snakemake,0,2025-10-17,,No description available.
